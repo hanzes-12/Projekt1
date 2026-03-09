@@ -35,12 +35,13 @@ nav li{
     font-size: larger;
     font-family: 'michroma', sans-serif;
     text-align: center; 
-    transition: background-color 5s;
+    transition: background-color .5s;
     transition: box-shadow 1s;
     }
 li:hover{
     background-color: rgb(12, 42, 73);
     box-shadow: 0px 0px 100px;
+    transition: background-color .5s;
 
     }
 nav ul{
@@ -95,8 +96,10 @@ h1{
  color: white;
  padding: 10px;
 }
-figcaption{
-    position: absolute; right: 0px; bottom: 5px;
+.figure figcaption{
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
     background-color: rgba(128, 128, 128, 0.532);
     color: white;
     
@@ -106,7 +109,7 @@ figcaption{
     border-style: solid;
     margin: 40px;
     padding: 10px;
-    padding-bottom: 80px;
+    padding-bottom: 150px;
 }
 .article img{
     height: 150px;
